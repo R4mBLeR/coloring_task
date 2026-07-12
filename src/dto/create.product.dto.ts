@@ -1,0 +1,35 @@
+export class CreateProductDto {
+  article!: string;
+  blind_id!: number;
+  brand_id!: number;
+  category_id!: number;
+  connection_tag_id!: number;
+  count!: number;
+  country_id!: number;
+  expense!: number;
+  is_active!: boolean;
+  is_coloring!: boolean;
+  length_cm!: number;
+  main_variant_id!: number;
+  package_height_mm!: number;
+  package_length_mm!: number;
+  package_width_mm!: number;
+  price!: number;
+  rating!: number;
+  sale_id!: number;
+  units_per_product!: number;
+  volume!: number;
+  weight!: number;
+  color_hex!: string;
+  delivery_duration!: Date;
+  drying_time!: Date;
+  base!: string;
+  color_name!: string;
+  description!: string;
+  meta_description!: string;
+  meta_title!: string;
+  models!: string;
+  preview_image_url!: string;
+  title!: string;
+  images!: string[];
+}
